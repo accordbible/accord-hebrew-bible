@@ -76,7 +76,7 @@ Union Version); clause segmentation of the Berean Study Bible; KJV
 versification of the text of BHS; SBL-style transliteration of the text of
 BHS; paragraph division of the text of BHS; poetic line segmentation of the
 text of BHS; and the design, coding and formatted materials of the online
-reader Marvel.bible — are released under the following license, which applies
+reader app.biblemate.ai — are released under the following license, which applies
 to the datasets in this extended project as well:
 
 <span property="dct:title">Open Hebrew Bible Project</span> by
