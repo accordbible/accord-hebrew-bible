@@ -1,6 +1,6 @@
-# Hebrew Bible
+# Accord Hebrew Bible
 
-Hebrew Bible — base text &amp; enhanced datasets · new uploads coming soon
+Accord Hebrew Bible — base text &amp; enhanced datasets · new uploads coming soon
 
 This is an extended project of the original repository
 [eliranwong/OpenHebrewBible](https://github.com/eliranwong/OpenHebrewBible)
